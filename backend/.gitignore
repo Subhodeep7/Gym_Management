@@ -1,0 +1,15 @@
+# Maven
+target/
+
+# Logs
+*.log
+
+# Compiled
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+
+# Env
+.env
