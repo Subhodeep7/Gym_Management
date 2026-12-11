@@ -29,7 +29,7 @@ const Login = () => {
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
           <div className="w-16 h-16 bg-blue-600 rounded-2xl flex items-center justify-center text-3xl font-bold text-white mx-auto mb-4">G</div>
-          <h1 className="text-3xl font-bold text-white">GymPro</h1>
+          <h1 className="text-3xl font-bold text-white">GymFIT</h1>
           <p className="text-gray-400 mt-1">Management System</p>
         </div>
 

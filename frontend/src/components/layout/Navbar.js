@@ -16,7 +16,7 @@ const titles = {
 
 const Navbar = () => {
   const location = useLocation();
-  const title = titles[location.pathname] || 'GymPro';
+  const title = titles[location.pathname] || 'GymFIT';
   const now = new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
 
   return (

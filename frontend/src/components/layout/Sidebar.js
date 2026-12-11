@@ -27,7 +27,7 @@ const Sidebar = () => {
         <div className="flex items-center gap-3">
           <div className="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center text-xl font-bold">G</div>
           <div>
-            <h1 className="text-white font-bold text-lg leading-tight">GymPro</h1>
+            <h1 className="text-white font-bold text-lg leading-tight">GymFIT</h1>
             <p className="text-gray-400 text-xs">Management System</p>
           </div>
         </div>
